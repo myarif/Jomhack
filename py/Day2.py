@@ -50,3 +50,16 @@ words_count = len(words)
 print("This Text have:", len(words), "words") 
 print("This Text have:", len(text),"characters")
 print("This Text have:", text.count('.')+text.count('!'),"sentence")
+
+
+# Answers from trainer:
+
+# char_count = len(text)
+# char_count_no_spaces = len(text.replace(' ', ''))
+# word_count = len(text.split())
+# sentence_count = text.count('.') + text.count('!') + text.count('?')
+
+# print(f"Character count (including spaces): {char_count}")            # 239
+# print(f"Character count (excluding spaces): {char_count_no_spaces}")  # 204
+# print(f"Word count: {word_count}")                                    # 38
+# print(f"Sentence count: {sentence_count}")                            
